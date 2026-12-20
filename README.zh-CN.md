@@ -1,4 +1,4 @@
-<p align="center"><img src="desktop/assets/workbench.png" width="72" alt="ERP-agent" /></p>
+<p align="center"><img src="./docs/media/order-desk.webp" width="100%" alt="在仓库的工作台前，操作员对照纸质清单，核对屏幕上的销售订单。" /></p>
 <h1 align="center">ERP-agent</h1>
 <h3 align="center">让 AI Agent 真正操作你的 ERP。</h3>
 <p align="center">给出业务目标，审查拟议变更，在 Odoo 中核对实际结果。</p>
@@ -7,13 +7,13 @@
 
 ## 演示
 
-![ERP-agent：审批销售订单确认并核验结果](docs/media/demo.gif)
+![ERP-agent：审批销售订单确认并核验结果](docs/media/order-review.zh.gif)
 
 > “S00012 未税金额低于 5,000 元就确认。S00009 不处理，不发货、不开票。”
 
 Agent 读取订单，为具体变更请求审批，执行获批动作，再从 Odoo 回读结果。执行台把目标、当前动作、审批和证据放在一起，聊天始终在旁边。
 
-演示压缩呈现了一次真实模型/API 跑测的记录状态，业务发生在隔离 Odoo 测试企业中。[验证记录](docs/ui-integration-20261002.md)分别列出这次桌面业务，以及用于检查整合后端的三道 ERP-Bench 任务。
+动画根据隔离 Odoo 测试企业中一次真实的模型/API 运行记录重绘。[验证记录](docs/ui-integration-20261002.md)分别列出这次桌面业务，以及用于检查整合后端的三道 ERP-Bench 任务。
 
 **销售 · 采购 · 库存 · 制造 · 开票 · 付款 · 退款 · 对账**
 
