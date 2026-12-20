@@ -1,4 +1,4 @@
-<p align="center"><img src="desktop/assets/workbench.png" width="72" alt="ERP-agent" /></p>
+<p align="center"><img src="./docs/media/order-desk.webp" width="100%" alt="An operator checks a sales order on screen against a printed list at a warehouse desk." /></p>
 <h1 align="center">ERP-agent</h1>
 <h3 align="center">An AI Agent that can actually operate your ERP.</h3>
 <p align="center">Give it a business goal. Review the changes. See what actually happened in Odoo.</p>
@@ -7,13 +7,13 @@
 
 ## Demo
 
-![ERP-agent: review a sales confirmation and verify its result](docs/media/demo.gif)
+![ERP-agent: review a sales confirmation and verify its result](docs/media/order-review.en.gif)
 
 > “Confirm S00012 if its untaxed amount is under 5,000 CNY. Leave S00009 alone. No shipment or invoice.”
 
 The agent reads the order, requests approval for the exact change, executes the approved action, and reads the result back. The execution desk keeps the goal, current action, approvals and evidence together; chat stays alongside it.
 
-The condensed demo shows recorded states from a real model/API run against an isolated Odoo test company. [Validation results](docs/ui-integration-20261002.md) distinguish this desktop workflow from the three ERP-Bench tasks used to check the integrated backend.
+This animation illustrates a recorded run with a real model API in an isolated Odoo test company. [Validation results](docs/ui-integration-20261002.md) distinguish this desktop workflow from the three ERP-Bench tasks used to check the integrated backend.
 
 **Sales · Purchasing · Inventory · Manufacturing · Invoicing · Payments · Refunds · Reconciliation**
 
