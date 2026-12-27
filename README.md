@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./docs/media/order-flight.svg" width="336" alt="" />
-</p>
-
 <h1 align="center">ERP-agent</h1>
 
 <p align="center">
@@ -11,12 +7,12 @@
 <p align="center"><img src="./docs/media/order-desk.webp" width="100%" alt="An operator checks a sales order on screen against a printed list at a warehouse desk." /></p>
 
 <p align="center">
-  <strong>An AI Agent that can actually operate your ERP.</strong><br>
-  Give it a business goal. Review the change. Check the result in Odoo.
+  <strong>Approve changes before they reach Odoo.</strong><br>
+  Check the order in Odoo after the agent acts.
 </p>
 
 <p align="center">
-  <strong><a href="#demo">▶ Demo</a></strong> &nbsp;·&nbsp; <a href="#try-it">Try it</a> &nbsp;·&nbsp; <a href="docs/development.zh-CN.md">Docs (中文)</a> &nbsp;·&nbsp; <a href="TESTING.md">Tests</a>
+  <strong><a href="#demo">▶ See the demo</a></strong> &nbsp;·&nbsp; <a href="#try-it">Try it</a> &nbsp;·&nbsp; <a href="docs/development.zh-CN.md">Docs (中文)</a> &nbsp;·&nbsp; <a href="TESTING.md">Tests</a>
 </p>
 
 <p align="center">
@@ -25,16 +21,18 @@
 
 <a name="demo"></a>
 
-## 📦 Confirm S00012 only
+## From approval to verification
 
 <p align="center">
-  <a href="./docs/media/order-approval.en.gif"><img src="./docs/media/order-approval.en.gif" width="380" alt="Human approval for S00012 only. The untaxed amount of 1,824 CNY is below the 5,000 CNY limit." /></a>
-  <a href="./docs/media/order-readback.en.gif"><img src="./docs/media/order-readback.en.gif" width="380" alt="Odoo shows S00012 confirmed and S00009 still in draft. No shipment or invoice." /></a>
+  <a href="./docs/media/workbench-approval.gif"><img src="./docs/media/workbench-approval.gif" width="380" alt="Review the details of S00012 and approve the confirmation in the execution desk." /></a>
+  <a href="./docs/media/workbench-readback.gif"><img src="./docs/media/workbench-readback.gif" width="380" alt="Open the independent Odoo readback in the execution history and check that S00012 is confirmed." /></a>
 </p>
 
-The untaxed amount was **1,824 CNY**. After human approval, Odoo showed S00012 confirmed and S00009 still in draft. Nothing shipped and no invoice was created.
+The approval shows **2,061.12 CNY** including tax. The limit applies to the **1,824 CNY** untaxed amount. S00012 was confirmed and S00009 stayed in draft. No goods shipped and no invoice was issued.
 
-The animations illustrate a recorded run in an isolated Odoo test company. [Full demo](docs/media/order-review.en.gif) · [Desktop capture (中文)](docs/media/workbench-trace.png) · [Validation notes (中文)](docs/ui-integration-20261002.md)
+[Full window replay](./docs/media/workbench-replay.gif) · [Run notes (Chinese)](docs/ui-integration-20261002.md)
+
+Both clips show the desktop app’s Chinese interface in dark mode, replaying the approval and verification records from one Odoo test run offline.
 
 **Sales · Purchasing · Inventory · Manufacturing · Invoicing · Payments · Refunds · Reconciliation**
 

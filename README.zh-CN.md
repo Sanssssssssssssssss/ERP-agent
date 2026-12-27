@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./docs/media/order-flight.svg" width="336" alt="" />
-</p>
-
 <h1 align="center">ERP-agent</h1>
 
 <p align="center">
@@ -11,12 +7,12 @@
 <p align="center"><img src="./docs/media/order-desk.webp" width="100%" alt="在仓库的工作台前，操作员对照纸质清单，核对屏幕上的销售订单。" /></p>
 
 <p align="center">
-  <strong>让 AI Agent 真正操作你的 ERP。</strong><br>
-  给出目标，审批变更，在 Odoo 核对结果。
+  <strong>Agent 改单前，先由你审批。</strong><br>
+  执行后，从 Odoo 重新读取单据，核对结果。
 </p>
 
 <p align="center">
-  <strong><a href="#演示">▶ 看演示</a></strong> &nbsp;·&nbsp; <a href="#开始使用">开始使用</a> &nbsp;·&nbsp; <a href="docs/development.zh-CN.md">文档</a> &nbsp;·&nbsp; <a href="TESTING.md">测试</a>
+  <strong><a href="#演示">▶ 订单演示</a></strong> &nbsp;·&nbsp; <a href="#开始使用">开始使用</a> &nbsp;·&nbsp; <a href="docs/development.zh-CN.md">文档</a> &nbsp;·&nbsp; <a href="TESTING.md">测试</a>
 </p>
 
 <p align="center">
@@ -25,16 +21,18 @@
 
 <a name="演示"></a>
 
-## 📦 只确认 S00012
+## 从审批到核验
 
 <p align="center">
-  <a href="./docs/media/order-approval.zh.gif"><img src="./docs/media/order-approval.zh.gif" width="380" alt="人工审批。S00012 未税金额为 1,824 元，低于 5,000 元。只批准确认这张订单。" /></a>
-  <a href="./docs/media/order-readback.zh.gif"><img src="./docs/media/order-readback.zh.gif" width="380" alt="Odoo 回读。S00012 已确认，S00009 仍为草稿。未发货、未开票。" /></a>
+  <a href="./docs/media/workbench-approval.gif"><img src="./docs/media/workbench-approval.gif" width="380" alt="在执行台核对 S00012 的单据和商品明细，点击批准这项业务动作。" /></a>
+  <a href="./docs/media/workbench-readback.gif"><img src="./docs/media/workbench-readback.gif" width="380" alt="在执行结果中打开独立回读快照，查看销售订单 S00012 已确认。" /></a>
 </p>
 
-S00012 未税 **1,824 元**，获批后已确认。Odoo 回读显示，S00009 仍是草稿，未发货、未开票。
+S00012 的未税金额是 **1,824 元**，低于 5,000 元。审批页显示的是含税总额 **2,061.12 元**。审批后，S00012 已确认，S00009 仍是草稿，未发货、未开票。
 
-动图根据隔离 Odoo 测试企业中的一次真实运行记录重绘。[完整演示](docs/media/order-review.zh.gif) · [执行台原图](docs/media/workbench-trace.png) · [验证记录](docs/ui-integration-20261002.md)
+[看完整窗口回放](./docs/media/workbench-replay.gif) · [查看运行记录](docs/ui-integration-20261002.md)
+
+动图录自桌面应用的深色界面，离线回放同一次 Odoo 测试的审批和核验记录。
 
 **销售 · 采购 · 库存 · 制造 · 开票 · 付款 · 退款 · 对账**
 
