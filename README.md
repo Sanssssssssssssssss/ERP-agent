@@ -1,23 +1,44 @@
-<p align="center"><img src="desktop/assets/workbench.png" width="72" alt="ERP-agent" /></p>
 <h1 align="center">ERP-agent</h1>
-<h3 align="center">An AI Agent that can actually operate your ERP.</h3>
-<p align="center">Give it a business goal. Review the changes. See what actually happened in Odoo.</p>
-<p align="center"><a href="#demo">Demo</a> · <a href="#try-it">Try it</a> · <a href="docs/development.zh-CN.md">Docs</a> · <a href="TESTING.md">Tests</a> · <a href="README.zh-CN.md">简体中文</a></p>
-<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT" /></a> <a href="https://github.com/Sanssssssssssssssss/ERP-agent/actions/workflows/checks.yml"><img src="https://github.com/Sanssssssssssssssss/ERP-agent/actions/workflows/checks.yml/badge.svg?branch=main" alt="Checks" /></a> <img src="https://img.shields.io/badge/Odoo-19-714B67" alt="Odoo 19" /> <img src="https://img.shields.io/badge/Desktop-Windows-467C7A" alt="Windows desktop" /></p>
 
-## Demo
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
+</p>
 
-![ERP-agent: review a sales confirmation and verify its result](docs/media/demo.gif)
+<p align="center"><img src="./docs/media/order-desk.webp" width="100%" alt="An operator checks a sales order on screen against a printed list at a warehouse desk." /></p>
 
-> “Confirm S00012 if its untaxed amount is under 5,000 CNY. Leave S00009 alone. No shipment or invoice.”
+<p align="center">
+  <strong>Approve changes before they reach Odoo.</strong><br>
+  Check the order in Odoo after the agent acts.
+</p>
 
-The agent reads the order, requests approval for the exact change, executes the approved action, and reads the result back. The execution desk keeps the goal, current action, approvals and evidence together; chat stays alongside it.
+<p align="center">
+  <strong><a href="#demo">▶ See the demo</a></strong> &nbsp;·&nbsp; <a href="#try-it">Try it</a> &nbsp;·&nbsp; <a href="docs/development.zh-CN.md">Docs (中文)</a> &nbsp;·&nbsp; <a href="TESTING.md">Tests</a>
+</p>
 
-The condensed demo shows recorded states from a real model/API run against an isolated Odoo test company. [Validation results](docs/ui-integration-20261002.md) distinguish this desktop workflow from the three ERP-Bench tasks used to check the integrated backend.
+<p align="center">
+  “Confirm S00012 if its untaxed amount is under 5,000 CNY.<br> Leave S00009 alone. No shipment or invoice.”
+</p>
+
+<a name="demo"></a>
+
+## From approval to verification
+
+<p align="center">
+  <a href="./docs/media/workbench-approval.gif"><img src="./docs/media/workbench-approval.gif" width="380" alt="Review the details of S00012 and approve the confirmation in the execution desk." /></a>
+  <a href="./docs/media/workbench-readback.gif"><img src="./docs/media/workbench-readback.gif" width="380" alt="Open the independent Odoo readback in the execution history and check that S00012 is confirmed." /></a>
+</p>
+
+The approval shows **2,061.12 CNY** including tax. The limit applies to the **1,824 CNY** untaxed amount. S00012 was confirmed and S00009 stayed in draft. No goods shipped and no invoice was issued.
+
+[Full window replay](./docs/media/workbench-replay.gif) · [Run notes (Chinese)](docs/ui-integration-20261002.md)
+
+Both clips show the desktop app’s Chinese interface in dark mode, replaying the approval and verification records from one Odoo test run offline.
 
 **Sales · Purchasing · Inventory · Manufacturing · Invoicing · Payments · Refunds · Reconciliation**
 
 ## From a request to an ERP result
+
+The execution desk keeps the goal, current action, approvals and evidence together, with chat alongside.
 
 - **Describe the work.** Ask questions in chat, then confirm the business goal and scope.
 - **Follow execution.** See the current action and progress, live model messages and observed documents.
@@ -26,9 +47,9 @@ The condensed demo shows recorded states from a real model/API run against an is
 
 Business state, approvals and action receipts persist across interruptions. An uncertain write requires reconciliation before further execution. Tool availability follows the current task; field access and action approval remain explicit.
 
-![Trace: readable tools, risk and result details](docs/media/workbench-trace.png)
-
 ## Try it
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT" /></a> <a href="https://github.com/Sanssssssssssssssss/ERP-agent/actions/workflows/checks.yml"><img src="https://github.com/Sanssssssssssssssss/ERP-agent/actions/workflows/checks.yml/badge.svg?branch=main" alt="Checks" /></a> <img src="https://img.shields.io/badge/Odoo-19-714B67" alt="Odoo 19" /> <img src="https://img.shields.io/badge/Desktop-Windows-467C7A" alt="Windows desktop" /></p>
 
 Bring your own **Odoo 19 JSON-2 connection** and **model endpoint**.
 
