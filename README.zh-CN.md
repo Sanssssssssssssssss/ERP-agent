@@ -1,4 +1,7 @@
-<h1 align="center">ERP-agent</h1>
+<h1 align="center">
+  <img src="./docs/media/wordmark.svg" width="320" alt=""><br>
+  <sub>ERP-agent</sub>
+</h1>
 
 <p align="center">
   <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
