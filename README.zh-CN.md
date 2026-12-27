@@ -1,23 +1,46 @@
-<p align="center"><img src="./docs/media/order-desk.webp" width="100%" alt="在仓库的工作台前，操作员对照纸质清单，核对屏幕上的销售订单。" /></p>
+<p align="center">
+  <img src="./docs/media/order-flight.svg" width="336" alt="" />
+</p>
+
 <h1 align="center">ERP-agent</h1>
-<h3 align="center">让 AI Agent 真正操作你的 ERP。</h3>
-<p align="center">给出业务目标，审查拟议变更，在 Odoo 中核对实际结果。</p>
-<p align="center"><a href="#演示">演示</a> · <a href="#开始使用">开始使用</a> · <a href="docs/development.zh-CN.md">文档</a> · <a href="TESTING.md">测试</a> · <a href="README.md">English</a></p>
-<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT" /></a> <a href="https://github.com/Sanssssssssssssssss/ERP-agent/actions/workflows/checks.yml"><img src="https://github.com/Sanssssssssssssssss/ERP-agent/actions/workflows/checks.yml/badge.svg?branch=main" alt="Checks" /></a> <img src="https://img.shields.io/badge/Odoo-19-714B67" alt="Odoo 19" /> <img src="https://img.shields.io/badge/Desktop-Windows-467C7A" alt="Windows 桌面" /></p>
 
-## 演示
+<p align="center">
+  <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
+</p>
 
-![ERP-agent：审批销售订单确认并核验结果](docs/media/order-review.zh.gif)
+<p align="center"><img src="./docs/media/order-desk.webp" width="100%" alt="在仓库的工作台前，操作员对照纸质清单，核对屏幕上的销售订单。" /></p>
 
-> “S00012 未税金额低于 5,000 元就确认。S00009 不处理，不发货、不开票。”
+<p align="center">
+  <strong>让 AI Agent 真正操作你的 ERP。</strong><br>
+  给出目标，审批变更，在 Odoo 核对结果。
+</p>
 
-Agent 读取订单，为具体变更请求审批，执行获批动作，再从 Odoo 回读结果。执行台把目标、当前动作、审批和证据放在一起，聊天始终在旁边。
+<p align="center">
+  <strong><a href="#演示">▶ 看演示</a></strong> &nbsp;·&nbsp; <a href="#开始使用">开始使用</a> &nbsp;·&nbsp; <a href="docs/development.zh-CN.md">文档</a> &nbsp;·&nbsp; <a href="TESTING.md">测试</a>
+</p>
 
-动画根据隔离 Odoo 测试企业中一次真实的模型/API 运行记录重绘。[验证记录](docs/ui-integration-20261002.md)分别列出这次桌面业务，以及用于检查整合后端的三道 ERP-Bench 任务。
+<p align="center">
+  “S00012 未税金额低于 5,000 元就确认。<br> S00009 不处理，不发货、不开票。”
+</p>
+
+<a name="演示"></a>
+
+## 📦 只确认 S00012
+
+<p align="center">
+  <a href="./docs/media/order-approval.zh.gif"><img src="./docs/media/order-approval.zh.gif" width="380" alt="人工审批。S00012 未税金额为 1,824 元，低于 5,000 元。只批准确认这张订单。" /></a>
+  <a href="./docs/media/order-readback.zh.gif"><img src="./docs/media/order-readback.zh.gif" width="380" alt="Odoo 回读。S00012 已确认，S00009 仍为草稿。未发货、未开票。" /></a>
+</p>
+
+S00012 未税 **1,824 元**，获批后已确认。Odoo 回读显示，S00009 仍是草稿，未发货、未开票。
+
+动图根据隔离 Odoo 测试企业中的一次真实运行记录重绘。[完整演示](docs/media/order-review.zh.gif) · [执行台原图](docs/media/workbench-trace.png) · [验证记录](docs/ui-integration-20261002.md)
 
 **销售 · 采购 · 库存 · 制造 · 开票 · 付款 · 退款 · 对账**
 
 ## 从业务要求到 ERP 结果
+
+执行台把目标、当前动作、审批和证据放在一起，聊天始终在旁边。
 
 - **说明业务。** 在聊天中查询和沟通，确认业务目标与范围后开始执行。
 - **跟上进度。** 直接看到当前动作、执行过程、模型流式消息和已观测单据。
@@ -26,9 +49,9 @@ Agent 读取订单，为具体变更请求审批，执行获批动作，再从 O
 
 业务状态、审批和动作账本会持久保存，支持中断后恢复。不确定写入必须先核对再继续。工具按当前任务开放，字段访问与逐项审批保持明确。
 
-![Trace：工具用途、风险与结果详情](docs/media/workbench-trace.png)
-
 ## 开始使用
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT" /></a> <a href="https://github.com/Sanssssssssssssssss/ERP-agent/actions/workflows/checks.yml"><img src="https://github.com/Sanssssssssssssssss/ERP-agent/actions/workflows/checks.yml/badge.svg?branch=main" alt="Checks" /></a> <img src="https://img.shields.io/badge/Odoo-19-714B67" alt="Odoo 19" /> <img src="https://img.shields.io/badge/Desktop-Windows-467C7A" alt="Windows 桌面" /></p>
 
 需要自己的 **Odoo 19 JSON-2 连接**与**模型服务**。
 
